@@ -1,0 +1,27 @@
+@import "tailwindcss";
+/* Custom Container Here */
+.container{
+    @apply max-w-[1230px] px-7.5 mx-auto
+}
+@theme{
+    --font-poppins: "Poppins", sans-serif;
+    --font-inter: "Inter", sans-serif;
+}
+body{
+    @apply font-poppins
+}
+@layer{
+    .custom-select option{
+        background-color: white;
+        color: black;
+    }
+    .custom-select{
+        background-color: rgba(0, 0, 0, 0.2);
+    }
+    .shadow-cart{
+        box-shadow: 0 1px 13px rgba(0, 0, 0, 0.05);
+    }
+}
+.main-menu ul li a{
+    @apply relative before:absolute before:left-0 before:-bottom-1 before:w-0 before:h-0.5 before:bg-black before:rounded-full before:opacity-0 before:invisible group-hover:before:w-full group-hover:before:opacity-100 group-hover:before:visible group-hover:before:duration-500 group-hover:before:transition-all
+}
